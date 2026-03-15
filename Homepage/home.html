@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Samaya</title>
+    <link rel="stylesheet" href="Style.css">
+</head>
+<header>
+    <!-- making a nav bar  -->
+    <nav id="nav-bar">
+        <a href="/Homepage/home.html" class="logo"> Samaya</a>
+        <ul>
+            <li> <a href="/Homepage/home.html">Home</a></li>
+            <li> <a href="/Blog/blog.html">Blog</a></li>
+            <li> <a href="/Researchpage/Research.html">Research</a></li>
+            <li> <a href="/Product/product.html">Product</a></li>
+            <li> <a href="/Aboutuspage/About-us/about.html">About-us</a></li>
+        </ul>
+    </nav>
+</header>
+
+<body>
+  <!-- developing hero section -->
+    <section class="hero-section">
+        <div class="Heading">
+            <p>Buy Time and never regret</p>
+            <a href="/Product/product.html"><button  style="cursor: pointer;">Shop now</button></a>
+        </div>
+        <div class="hero">
+            <img src="/Homepage/Images/1.png" alt="heroimage">
+        </div>
+    </section>
+
+
+
+<!-- making featured products for more visual appeal -->
+<section id="featured-product">
+    <div class="container">
+      <h2 class="section-title">Featured Products</h2>
+      <div class="product-grid">
+        <!-- Product Card 1 -->
+        <div class="product-card">
+          <img src="/Homepage/Images/watch1.jpg" alt="Watch 1">
+          <h3>Uno wrist watch</h3>
+          <p class="price">Rs.1200</p>
+          <button onclick="addtocart()" class="add-to-cart">Add to Cart</button>
+        </div>
+        <!-- Product Card 2 -->
+        <div class="product-card">
+          <img src="/Homepage/Images/watch2.jpg" alt="Watch 2">
+          <h3>JBW Grade-a</h3>
+          <p class="price">Rs.2999</p>
+          <button onclick="addtocart()" class="add-to-cart">Add to Cart</button>
+        </div>
+        <!-- Product Card 3 -->
+        <div class="product-card">
+          <img src="/Homepage/Images/Watch3.jpg" alt="Watch 3">
+          <h3>Sunflower ladies Watch</h3>
+          <p class="price">Rs.499</p>
+          <button onclick="addtocart()" class="add-to-cart">Add to Cart</button>
+        </div>
+        <!-- Product Card 4 -->
+        <div class="product-card">
+          <img src="/Homepage/Images/watch4.jpg" alt="Watch 4">
+          <h3>Sakagen Denmark</h3>
+          <p class="price">Rs.1999</p>
+          <button onclick="addtocart()" class="add-to-cart">Add to Cart</button>
+        </div>
+        <!-- Product Card 5 -->
+        <div class="product-card">
+          <img src="/Homepage/Images/watch5.jpg" alt="Watch 5">
+          <h3>Skagen hand watch</h3>
+          <p class="price">Rs.1999</p>
+          <button onclick="addtocart()" class="add-to-cart">Add to Cart</button>
+        </div>
+        <!-- Product Card 6 -->
+        <div class="product-card">
+          <img src="/Homepage/Images/watch6.jpg" alt="Watch 6">
+          <h3>JBW GOLD Duplicate</h3>
+          <p class="price">Rs.1000</p>
+          <button onclick="addtocart()" class="add-to-cart">Add to Cart</button>
+        </div>
+        <!-- Product Card 7 -->
+        <div class="product-card">
+          <img src="/Homepage/Images/watch7.jpg" alt="Watch 7">
+          <h3>JBW GOLD </h3>
+          <p class="price">Rs.10000</p>
+          <button onclick="addtocart()" class="add-to-cart">Add to Cart</button>
+        </div>
+        <!-- Product Card 8 -->
+        <div class="product-card">
+          <img src="/Homepage/Images/watch8.png" alt="Watch 8">
+          <h3>Henry's stikla</h3>
+          <p class="price">Rs.9499</p>
+          <button onclick="addtocart()" class="add-to-cart">Add to Cart</button>
+        </div>
+        <!-- Product Card 9 -->
+        <div class="product-card">
+          <img src="/Homepage/Images/watch9.jpg" alt="Watch 9">
+          <h3>Pinky diamond</h3>
+          <p class="price">Rs.20000</p>
+          <button onclick="addtocart()" class="add-to-cart">Add to Cart</button>
+        </div>
+      </div>
+    </div>
+  </section>
+  
+<!-- some testimonials from happy customers  -->
+  <div class="testimonial-section">
+    <div class="testimonial-header">What Our Customers Say</div>
+    <div id="testimonial" class="testimonial">
+      "Samaya watches are simply amazing! The quality is unmatched, and they look stunning."
+    </div>
+    <div id="customer" class="customer">- Alex J.</div>
+    <button class="change-btn" onclick="showRandomTestimonial()">Next Testimonial</button>
+  </div>
+
+  
+<!-- script for the testomonials  -->
+  <script>
+    const testimonials = [
+      {
+        text: "Samaya watches are simply amazing! The quality is unmatched, and they look stunning.",
+        customer: "- Alex J."
+      },
+      {
+        text: "I bought a watch from Samaya, and it exceeded all my expectations. Highly recommend!",
+        customer: "- Priya S."
+      },
+      {
+        text: "Excellent craftsmanship and stylish designs. Samaya never disappoints.",
+        customer: "- Robert T."
+      },
+      {
+        text: "The perfect blend of elegance and functionality. Samaya watches are a must-have!",
+        customer: "- Sarah L."
+      },
+      {
+        text: "I’ve received so many compliments on my Samaya watch. Great product!",
+        customer: "- Michael B."
+      }
+    ];
+
+    function showRandomTestimonial() {
+      const randomIndex = Math.floor(Math.random() * testimonials.length);
+      document.getElementById("testimonial").textContent = testimonials[randomIndex].text;
+      document.getElementById("customer").textContent = testimonials[randomIndex].customer;
+    }
+  </script>
+  <!-- connecting external js to html -->
+<script src="script.js"></script>
+
+</body>
+
+<!-- making footer -->
+<footer class="footer">
+    <div class="footer-container">
+      <div class="footer-logo">
+        <h2>Samaya</h2>
+      </div>
+      <div class="footer-links">
+        <a href="/Aboutuspage/About-us/about.html">About Us</a>
+        <a href="/Aboutuspage/About-us/about.html">Contact</a>
+        <a href="#">Privacy Policy</a>
+        <a href="#">Terms of Service</a>
+      </div>
+      <div class="footer-social">
+        <a href="https://www.facebook.com">Facebook</a>
+        <a href="https://www.instagram.com">Instagram</a>
+        <a href="https://www.twitter.com">Twitter</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2025 Samaya's. All rights reserved.</p>
+    </div>
+  </footer>
+</html>
